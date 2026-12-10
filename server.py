@@ -8,4 +8,8 @@ app = FastAPI(title='Service1', version=SERVICE_VERSION)
 
 @app.get("/health")
 def helth():
-    return {"status":"Ok","version":SERVICE_VERSION}
+    return {
+    "status": "ok",
+    "service": "Service1",
+    "version": SERVICE_VERSION,
+}
